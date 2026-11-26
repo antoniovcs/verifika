@@ -1,0 +1,13 @@
+## 7. Estados
+
+```mermaid
+stateDiagram-v2
+    [*] --> Agendada
+    Agendada --> Confirmada: el dueno confirma
+    Agendada --> Cancelada: se cancela a tiempo
+    Confirmada --> Atendida: llega a consulta
+    Confirmada --> NoAsistio: no se presenta
+    Atendida --> [*]
+    Cancelada --> [*]
+    NoAsistio --> [*]
+```
