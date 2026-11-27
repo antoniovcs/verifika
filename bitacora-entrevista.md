@@ -1,6 +1,6 @@
 # Bitácora de entrevista · Verifika
 
-*Entrevistado: dupla, representando al responsable de moderación y curación de fuentes (según ficha de dominio).*
+*Entrevistado: Fabio Perez
 
 ## 1. Preguntas de verificación
 
